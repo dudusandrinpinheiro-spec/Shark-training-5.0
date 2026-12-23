@@ -1,0 +1,23 @@
+SHARK TRAINING — PACOTE COMPLETO
+
+Conteúdo:
+- index.html: aplicativo completo, baseado no arquivo enviado.
+- Painel semanal: cada cartão consulta a data correta do respectivo dia da semana, preservando os estados concluído/em andamento.
+- manifest.json, sw.js: suporte PWA e cache básico.
+- logo-shark.png, icon-192.png, icon-512.png: identidade visual e ícones.
+
+PUBLICAÇÃO NO GITHUB PAGES (Android):
+1. Crie um repositório novo no GitHub.
+2. Na página do repositório, toque em Add file > Upload files.
+3. Extraia este ZIP no celular e envie TODOS os arquivos que estão dentro da pasta SHARK_TRAINING_COMPLETO (não envie a pasta compactada).
+4. Faça Commit changes.
+5. Abra Settings > Pages. Em Build and deployment, escolha Deploy from a branch; branch main e pasta /(root); salve.
+6. Aguarde o GitHub Pages publicar e abra o endereço gerado.
+
+IMPORTANTE SOBRE SEUS DADOS:
+O SHARK TRAINING salva os registros no armazenamento do navegador. Como o endereço do repositório novo será diferente, os dados locais do site antigo não migram automaticamente. Antes de trocar, abra o app antigo > Histórico > Backup JSON e guarde o arquivo. Depois, no app novo, entre em Histórico > Importar JSON para recuperar seus treinos.
+
+NOTAS:
+- O app mantém as funcionalidades presentes no index.html enviado, incluindo treino, sessão extra, histórico, evolução, configurações, câmera e importação/exportação.
+- A câmera usa bibliotecas/modelos carregados pela internet; o restante da interface pode abrir pelo cache após a primeira visita.
+- Não apague o repositório antigo até confirmar que o novo está funcionando e que seus dados foram importados.
